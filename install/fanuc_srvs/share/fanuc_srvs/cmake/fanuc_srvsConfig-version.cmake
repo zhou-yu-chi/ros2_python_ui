@@ -1,0 +1,1 @@
+/home/rex/ros2_ws/build/fanuc_srvs/ament_cmake_core/fanuc_srvsConfig-version.cmake

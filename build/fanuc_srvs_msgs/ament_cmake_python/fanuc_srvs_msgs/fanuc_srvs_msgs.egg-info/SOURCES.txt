@@ -1,0 +1,6 @@
+setup.py
+fanuc_srvs_msgs/__init__.py
+fanuc_srvs_msgs.egg-info/PKG-INFO
+fanuc_srvs_msgs.egg-info/SOURCES.txt
+fanuc_srvs_msgs.egg-info/dependency_links.txt
+fanuc_srvs_msgs.egg-info/top_level.txt

@@ -1,0 +1,9 @@
+{
+  "package_name": "fanuc_srvs_msgs",
+  "non_idl_tuples": [
+    "/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_srvs/fanuc_srvs_msgs:srv/GripperMove.srv",
+    "/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_srvs/fanuc_srvs_msgs:srv/ToolChange.srv",
+    "/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_srvs/fanuc_srvs_msgs:srv/ScrewdriverMove.srv",
+    "/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_srvs/fanuc_srvs_msgs:srv/ScrewdriverScrew.srv"
+  ]
+}

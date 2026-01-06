@@ -1,0 +1,11 @@
+source;share/fanuc_control/hook/cmake_prefix_path.ps1
+source;share/fanuc_control/hook/cmake_prefix_path.dsv
+source;share/fanuc_control/hook/cmake_prefix_path.sh
+source;share/fanuc_control/hook/ld_library_path_lib.ps1
+source;share/fanuc_control/hook/ld_library_path_lib.dsv
+source;share/fanuc_control/hook/ld_library_path_lib.sh
+source;share/fanuc_control/local_setup.bash
+source;share/fanuc_control/local_setup.dsv
+source;share/fanuc_control/local_setup.ps1
+source;share/fanuc_control/local_setup.sh
+source;share/fanuc_control/local_setup.zsh

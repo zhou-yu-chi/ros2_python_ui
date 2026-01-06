@@ -1,0 +1,1 @@
+/home/rex/ros2_ws/src/lrmate200id7l_moveit_config/launch/setup_assistant.launch.py

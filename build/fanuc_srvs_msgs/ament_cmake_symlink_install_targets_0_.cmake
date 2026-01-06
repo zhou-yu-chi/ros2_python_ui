@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/rex/ros2_ws/build/fanuc_srvs_msgs/rosidl_generator_py/fanuc_srvs_msgs/fanuc_srvs_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" "TARGETS" "fanuc_srvs_msgs__rosidl_typesupport_fastrtps_c__pyext" "DESTINATION" "local/lib/python3.10/dist-packages/fanuc_srvs_msgs")

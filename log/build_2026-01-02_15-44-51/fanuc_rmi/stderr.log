@@ -1,0 +1,26 @@
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_rmi/src/rmi_driver.cpp:[m[K In member function '[01m[Kvoid rmi::RMIDriver::setTargetPosition(std::vector<double>)[m[K':
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_rmi/src/rmi_driver.cpp:250:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: '[01m[Kstd::vector<double>::size_type[m[K' {aka '[01m[Klong unsigned int[m[K'} and '[01m[Kint[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  250 |   if ([01;35m[Kpos_target_.size() == joint_number[m[K) {
+      |       [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_rmi/src/rmi_driver.cpp:[m[K In member function '[01m[Kvoid rmi::RMIDriver::setTargetPosVel(std::vector<double>, int, bool)[m[K':
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_rmi/src/rmi_driver.cpp:276:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: '[01m[Kstd::vector<double>::size_type[m[K' {aka '[01m[Klong unsigned int[m[K'} and '[01m[Kint[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  276 |   if ([01;35m[Kpos_target_.size() == joint_number[m[K) {
+      |       [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_rmi/src/rmi_driver.cpp:[m[K In member function '[01m[Kvoid rmi::RMIDriver::sendingThreadFunction()[m[K':
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_rmi/src/rmi_driver.cpp:350:21:[m[K [01;35m[Kwarning: [m[Kcatching polymorphic type '[01m[Kclass std::invalid_argument[m[K' by value [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcatch-value=-Wcatch-value=]8;;[m[K]
+  350 |         catch (std::[01;35m[Kinvalid_argument[m[K) {
+      |                     [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_rmi/src/rmi_driver.cpp:353:21:[m[K [01;35m[Kwarning: [m[Kcatching polymorphic type '[01m[Kclass std::out_of_range[m[K' by value [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcatch-value=-Wcatch-value=]8;;[m[K]
+  353 |         catch (std::[01;35m[Kout_of_range[m[K) {
+      |                     [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_rmi/src/rmi_driver.cpp:325:8:[m[K [01;35m[Kwarning: [m[Kunused variable '[01m[Kread[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  325 |   bool [01;35m[Kread[m[K=true;
+      |        [01;35m[K^~~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_rmi/src/rmi.cpp:[m[K In constructor '[01m[KRMI::RMI()[m[K':
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_rmi/src/rmi.cpp:28:16:[m[K [01;35m[Kwarning: [m[Kunused variable '[01m[Kcontrol_frequency[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   28 |   const double [01;35m[Kcontrol_frequency[m[K = 25.0;
+      |                [01;35m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_rmi/src/rmi.cpp:[m[K In function '[01m[Kint main(int, char**)[m[K':
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_rmi/src/rmi.cpp:58:10:[m[K [01;35m[Kwarning: [m[Kunused variable '[01m[Kdelta[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   58 |   double [01;35m[Kdelta[m[K = 0.1;
+      |          [01;35m[K^~~~~[m[K

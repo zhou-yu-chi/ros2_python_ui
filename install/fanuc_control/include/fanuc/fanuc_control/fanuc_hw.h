@@ -1,0 +1,1 @@
+/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_control/include/fanuc_control/fanuc_hw.h

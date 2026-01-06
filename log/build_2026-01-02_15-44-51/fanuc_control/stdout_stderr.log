@@ -1,0 +1,91 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found rclpy: 3.3.19 (/opt/ros/humble/share/rclpy/cmake)
+-- Found fanuc_eth_ip: 0.0.0 (/home/rex/ros2_ws/install/fanuc_eth_ip/share/fanuc_eth_ip/cmake)
+-- Found fanuc_rmi: 0.0.0 (/home/rex/ros2_ws/install/fanuc_rmi/share/fanuc_rmi/cmake)
+-- Found pluginlib: 5.1.2 (/opt/ros/humble/share/pluginlib/cmake)
+-- Found hardware_interface: 2.52.2 (/opt/ros/humble/share/hardware_interface/cmake)
+-- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")  
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/rex/ros2_ws/build/fanuc_control
+[ 50%] [32mBuilding CXX object CMakeFiles/fanuc.dir/src/fanuc_hw.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/dpm.dir/src/dpm.cpp.o[0m
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_control/src/dpm.cpp:[m[K In function '[01m[Kint main(int, char**)[m[K':
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_control/src/dpm.cpp:174:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: '[01m[Kint[m[K' and '[01m[Kstd::vector<std::__cxx11::basic_string<char> >::size_type[m[K' {aka '[01m[Klong unsigned int[m[K'} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  174 |     for(int i=0;[01;35m[Ki<c_names.size()[m[K;i++)
+      |                 [01;35m[K~^~~~~~~~~~~~~~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_control/src/dpm.cpp:183:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: '[01m[Kint[m[K' and '[01m[Kstd::vector<std::__cxx11::basic_string<char> >::size_type[m[K' {aka '[01m[Klong unsigned int[m[K'} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  183 |     for(int i=0;[01;35m[Ki<j_names.size()[m[K;i++)
+      |                 [01;35m[K~^~~~~~~~~~~~~~~[m[K
+[ 75%] [32m[1mLinking CXX shared library libfanuc.so[0m
+[ 75%] Built target fanuc
+[100%] [32m[1mLinking CXX executable dpm[0m
+[100%] Built target dpm
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control//hw_plugin.xml
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/include/fanuc/fanuc_control/fanuc_hw.h
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/launch/dpm_example.launch.py
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/launch/robot_bringup.launch.py
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/config/controllers.yaml
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/config/dpm_params.yaml
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/config/params.yaml
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/config/scaled_velocity_controller.yaml
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/lib/fanuc_control/dpm
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/environment/library_path.sh
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/environment/library_path.dsv
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/ament_index/resource_index/package_run_dependencies/fanuc_control
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/ament_index/resource_index/parent_prefix_path/fanuc_control
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/environment/ament_prefix_path.sh
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/environment/ament_prefix_path.dsv
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/environment/path.sh
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/environment/path.dsv
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/local_setup.bash
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/local_setup.sh
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/local_setup.zsh
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/local_setup.dsv
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/package.dsv
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/ament_index/resource_index/packages/fanuc_control
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/fanuc_control
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/cmake/fanuc_controlConfig.cmake
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/cmake/fanuc_controlConfig-version.cmake
+-- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/package.xml
+-- Installing: /home/rex/ros2_ws/install/fanuc_control/lib/libfanuc.so
+-- Set runtime path of "/home/rex/ros2_ws/install/fanuc_control/lib/libfanuc.so" to ""
+-- Installing: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/cmake/fanucExport.cmake
+-- Installing: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/cmake/fanucExport-noconfig.cmake

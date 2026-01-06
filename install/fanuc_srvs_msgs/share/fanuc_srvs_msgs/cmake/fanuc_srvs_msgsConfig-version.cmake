@@ -1,0 +1,1 @@
+/home/rex/ros2_ws/build/fanuc_srvs_msgs/ament_cmake_core/fanuc_srvs_msgsConfig-version.cmake

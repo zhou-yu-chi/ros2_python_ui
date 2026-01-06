@@ -1,0 +1,45 @@
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:20:30:[m[K [01;35m[Kwarning: [m[Kcharacter constant too long for its type
+   20 |     std::cerr << e.what() << [01;35m[K'connection not available. check ip\n'[m[K;
+      |                              [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:[m[K In member function '[01m[Kstd::vector<double> fanuc_eth_ip::get_current_joint_pos()[m[K':
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:58:17:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: '[01m[Kint[m[K' and '[01m[Kstd::vector<double>::size_type[m[K' {aka '[01m[Klong unsigned int[m[K'} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+   58 |   for (int i=0;[01;35m[Ki<j_val.size()[m[K;i++)
+      |                [01;35m[K~^~~~~~~~~~~~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:34:41:[m[K [01;35m[Kwarning: [m[Kvariable '[01m[Kbegin[m[K' set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+   34 |   std::chrono::steady_clock::time_point [01;35m[Kbegin[m[K = std::chrono::steady_clock::now();
+      |                                         [01;35m[K^~~~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:37:41:[m[K [01;35m[Kwarning: [m[Kvariable '[01m[Kend[m[K' set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+   37 |   std::chrono::steady_clock::time_point [01;35m[Kend[m[K = std::chrono::steady_clock::now();
+      |                                         [01;35m[K^~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:[m[K In member function '[01m[Kstd::vector<double> fanuc_eth_ip::get_current_pose()[m[K':
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:67:41:[m[K [01;35m[Kwarning: [m[Kvariable '[01m[Kbegin[m[K' set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+   67 |   std::chrono::steady_clock::time_point [01;35m[Kbegin[m[K = std::chrono::steady_clock::now();
+      |                                         [01;35m[K^~~~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:70:41:[m[K [01;35m[Kwarning: [m[Kvariable '[01m[Kend[m[K' set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+   70 |   std::chrono::steady_clock::time_point [01;35m[Kend[m[K = std::chrono::steady_clock::now();
+      |                                         [01;35m[K^~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:[m[K In member function '[01m[Kint fanuc_eth_ip::read_register(const int&)[m[K':
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:99:7:[m[K [01;35m[Kwarning: [m[Kunused variable '[01m[KnumArrays[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   99 |   int [01;35m[KnumArrays[m[K = myList.size() / 4;
+      |       [01;35m[K^~~~~~~~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:[m[K In member function '[01m[Kvoid fanuc_eth_ip::write_pos_register(std::vector<double>, int)[m[K':
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:123:17:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: '[01m[Kint[m[K' and '[01m[Kstd::vector<double>::size_type[m[K' {aka '[01m[Klong unsigned int[m[K'} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  123 |   for (int i=0;[01;35m[Ki<j_vals.size()[m[K;i++)
+      |                [01;35m[K~^~~~~~~~~~~~~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:143:41:[m[K [01;35m[Kwarning: [m[Kvariable '[01m[Kbegin[m[K' set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+  143 |   std::chrono::steady_clock::time_point [01;35m[Kbegin[m[K = std::chrono::steady_clock::now();
+      |                                         [01;35m[K^~~~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:146:41:[m[K [01;35m[Kwarning: [m[Kvariable '[01m[Kend[m[K' set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+  146 |   std::chrono::steady_clock::time_point [01;35m[Kend[m[K = std::chrono::steady_clock::now();
+      |                                         [01;35m[K^~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:[m[K In member function '[01m[Kbool fanuc_eth_ip::write_flag(bool, int)[m[K':
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:159:42:[m[K [01;35m[Kwarning: [m[Kunused parameter '[01m[Kval[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  159 | bool fanuc_eth_ip::write_flag([01;35m[Kconst bool val[m[K, const int pos)
+      |                               [01;35m[K~~~~~~~~~~~^~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:159:57:[m[K [01;35m[Kwarning: [m[Kunused parameter '[01m[Kpos[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  159 | bool fanuc_eth_ip::write_flag(const bool val, [01;35m[Kconst int pos[m[K)
+      |                                               [01;35m[K~~~~~~~~~~^~~[m[K
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:[m[K In member function '[01m[Kbool fanuc_eth_ip::writeDPMScaled(std::vector<double>, double)[m[K':
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip/src/fanuc_eth_ip.cpp:217:17:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: '[01m[Kint[m[K' and '[01m[Kstd::vector<double>::size_type[m[K' {aka '[01m[Klong unsigned int[m[K'} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  217 |   for (int i=0;[01;35m[Ki<vals.size()[m[K;i++)
+      |                [01;35m[K~^~~~~~~~~~~~[m[K

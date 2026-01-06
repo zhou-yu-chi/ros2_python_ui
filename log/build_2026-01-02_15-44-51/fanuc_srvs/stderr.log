@@ -1,0 +1,4 @@
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_srvs/fanuc_srvs/src/fanuc_srvs.cpp:[m[K In member function '[01m[Kvoid FanucSrvs::ActivateGripper(std::shared_ptr<std_srvs::srv::SetBool_Request_<std::allocator<void> > >, std::shared_ptr<std_srvs::srv::SetBool_Response_<std::allocator<void> > >)[m[K':
+[01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_srvs/fanuc_srvs/src/fanuc_srvs.cpp:103:62:[m[K [01;35m[Kwarning: [m[Kunused parameter '[01m[Krequest[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  103 |       [01;35m[Kconst std::shared_ptr<std_srvs::srv::SetBool::Request> request[m[K,
+      |       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~[m[K

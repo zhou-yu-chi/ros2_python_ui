@@ -1,0 +1,6 @@
+/home/rex/ros2_ws/install/fanuc_rmi/lib/librmi_communication.so
+/home/rex/ros2_ws/install/fanuc_rmi/lib/librmi_driver.so
+/home/rex/ros2_ws/install/fanuc_rmi/share/fanuc_rmi/cmake/rmi_communicationExport.cmake
+/home/rex/ros2_ws/install/fanuc_rmi/share/fanuc_rmi/cmake/rmi_communicationExport-noconfig.cmake
+/home/rex/ros2_ws/install/fanuc_rmi/share/fanuc_rmi/cmake/rmi_driverExport.cmake
+/home/rex/ros2_ws/install/fanuc_rmi/share/fanuc_rmi/cmake/rmi_driverExport-noconfig.cmake

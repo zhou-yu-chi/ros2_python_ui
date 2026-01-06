@@ -1,0 +1,1 @@
+/home/rex/ros2_ws/src/lrmate200id7l_moveit_config/launch/spawn_controllers.launch.py

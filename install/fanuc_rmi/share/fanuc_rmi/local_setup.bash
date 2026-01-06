@@ -1,0 +1,1 @@
+/home/rex/ros2_ws/build/fanuc_rmi/ament_cmake_environment_hooks/local_setup.bash

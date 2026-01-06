@@ -1,0 +1,1 @@
+/home/rex/ros2_ws/build/crx5ia_moveit_config/ament_cmake_core/crx5ia_moveit_configConfig-version.cmake

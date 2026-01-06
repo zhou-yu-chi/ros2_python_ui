@@ -1,0 +1,62 @@
+[0.023s] Invoking command in '/home/rex/ros2_ws/build/crx10ia_moveit_config': AMENT_PREFIX_PATH=/home/rex/ros2_ws/install/crx_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rex/ros2_ws/install/crx_description:/opt/ros/humble /usr/bin/cmake /home/rex/ros2_ws/src/ros2_fanuc_interface/crx_moveit_config/crx10ia_moveit_config -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rex/ros2_ws/install/crx10ia_moveit_config
+[0.103s] -- The C compiler identification is GNU 11.4.0
+[0.179s] -- The CXX compiler identification is GNU 11.4.0
+[0.183s] -- Detecting C compiler ABI info
+[0.273s] -- Detecting C compiler ABI info - done
+[0.283s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.283s] -- Detecting C compile features
+[0.283s] -- Detecting C compile features - done
+[0.286s] -- Detecting CXX compiler ABI info
+[0.376s] -- Detecting CXX compiler ABI info - done
+[0.385s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.385s] -- Detecting CXX compile features
+[0.387s] -- Detecting CXX compile features - done
+[0.387s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.514s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.600s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.720s] -- Configuring done
+[0.720s] -- Generating done
+[0.722s] -- Build files have been written to: /home/rex/ros2_ws/build/crx10ia_moveit_config
+[0.732s] Invoked command in '/home/rex/ros2_ws/build/crx10ia_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/rex/ros2_ws/install/crx_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rex/ros2_ws/install/crx_description:/opt/ros/humble /usr/bin/cmake /home/rex/ros2_ws/src/ros2_fanuc_interface/crx_moveit_config/crx10ia_moveit_config -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rex/ros2_ws/install/crx10ia_moveit_config
+[0.739s] Invoking command in '/home/rex/ros2_ws/build/crx10ia_moveit_config': AMENT_PREFIX_PATH=/home/rex/ros2_ws/install/crx_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rex/ros2_ws/install/crx_description:/opt/ros/humble /usr/bin/cmake --build /home/rex/ros2_ws/build/crx10ia_moveit_config -- -j12 -l12
+[0.789s] Invoked command in '/home/rex/ros2_ws/build/crx10ia_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/rex/ros2_ws/install/crx_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rex/ros2_ws/install/crx_description:/opt/ros/humble /usr/bin/cmake --build /home/rex/ros2_ws/build/crx10ia_moveit_config -- -j12 -l12
+[0.789s] Invoking command in '/home/rex/ros2_ws/build/crx10ia_moveit_config': AMENT_PREFIX_PATH=/home/rex/ros2_ws/install/crx_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rex/ros2_ws/install/crx_description:/opt/ros/humble /usr/bin/cmake --install /home/rex/ros2_ws/build/crx10ia_moveit_config
+[0.804s] -- Install configuration: ""
+[0.805s] -- Execute custom install script
+[0.805s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/ament_index/resource_index/package_run_dependencies/crx10ia_moveit_config
+[0.819s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/ament_index/resource_index/parent_prefix_path/crx10ia_moveit_config
+[0.828s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/environment/ament_prefix_path.sh
+[0.839s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/environment/ament_prefix_path.dsv
+[0.849s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/environment/path.sh
+[0.872s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/environment/path.dsv
+[0.880s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/local_setup.bash
+[0.889s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/local_setup.sh
+[0.904s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/local_setup.zsh
+[0.913s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/local_setup.dsv
+[0.927s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/package.dsv
+[0.938s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/ament_index/resource_index/packages/crx10ia_moveit_config
+[0.948s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/cmake/crx10ia_moveit_configConfig.cmake
+[0.956s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/cmake/crx10ia_moveit_configConfig-version.cmake
+[0.966s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/package.xml
+[0.975s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/launch/demo.launch.py
+[0.985s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/launch/move_group.launch.py
+[0.994s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/launch/moveit_rviz.launch.py
+[1.004s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/launch/rsp.launch.py
+[1.025s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/launch/setup_assistant.launch.py
+[1.030s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/launch/spawn_controllers.launch.py
+[1.039s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/launch/static_virtual_joint_tfs.launch.py
+[1.055s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/launch/warehouse_db.launch.py
+[1.066s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/config/crx10ia.ros2_control.xacro
+[1.075s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/config/crx10ia.srdf
+[1.087s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/config/crx10ia.urdf.xacro
+[1.106s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/config/initial_positions.yaml
+[1.122s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/config/joint_limits.yaml
+[1.145s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/config/kinematics.yaml
+[1.161s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/config/moveit.rviz
+[1.172s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/config/moveit_controllers.yaml
+[1.189s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/config/ompl_planning.yaml
+[1.206s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/config/pilz_cartesian_limits.yaml
+[1.231s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/config/ros2_controllers.yaml
+[1.258s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/config/sensors_3d.yaml
+[1.270s] -- Symlinking: /home/rex/ros2_ws/install/crx10ia_moveit_config/share/crx10ia_moveit_config/.setup_assistant
+[1.300s] Invoked command in '/home/rex/ros2_ws/build/crx10ia_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/rex/ros2_ws/install/crx_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rex/ros2_ws/install/crx_description:/opt/ros/humble /usr/bin/cmake --install /home/rex/ros2_ws/build/crx10ia_moveit_config

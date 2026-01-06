@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from fanuc_srvs_msgs/srv/ScrewdriverMove.srv
+// generated code does not contain a copyright notice
+
+
+module fanuc_srvs_msgs {
+  module srv {
+    struct ScrewdriverMove_Request {
+      int64 position;
+
+      int64 wait;
+    };
+    struct ScrewdriverMove_Response {
+      boolean success;
+    };
+  };
+};

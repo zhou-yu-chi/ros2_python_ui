@@ -1,0 +1,97 @@
+[0.006s] Invoking command in '/home/rex/ros2_ws/build/fanuc_control': AMENT_PREFIX_PATH=/home/rex/ros2_ws/install/fanuc_rmi:/home/rex/ros2_ws/install/fanuc_eth_ip:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rex/ros2_ws/install/fanuc_rmi:/home/rex/ros2_ws/install/fanuc_eth_ip:/opt/ros/humble LD_LIBRARY_PATH=/home/rex/ros2_ws/install/fanuc_rmi/lib:/home/rex/ros2_ws/install/fanuc_eth_ip/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_control -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rex/ros2_ws/install/fanuc_control
+[0.041s] -- The C compiler identification is GNU 11.4.0
+[0.077s] -- The CXX compiler identification is GNU 11.4.0
+[0.082s] -- Detecting C compiler ABI info
+[0.128s] -- Detecting C compiler ABI info - done
+[0.133s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.134s] -- Detecting C compile features
+[0.134s] -- Detecting C compile features - done
+[0.136s] -- Detecting CXX compiler ABI info
+[0.193s] -- Detecting CXX compiler ABI info - done
+[0.198s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.198s] -- Detecting CXX compile features
+[0.198s] -- Detecting CXX compile features - done
+[0.200s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.283s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.326s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.341s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.365s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.368s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.373s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.380s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.390s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.417s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.419s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.474s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.489s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.512s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.518s] -- Looking for pthread.h
+[0.567s] -- Looking for pthread.h - found
+[0.567s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.616s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.616s] -- Found Threads: TRUE  
+[0.651s] -- Found rclpy: 3.3.19 (/opt/ros/humble/share/rclpy/cmake)
+[0.651s] -- Found fanuc_eth_ip: 0.0.0 (/home/rex/ros2_ws/install/fanuc_eth_ip/share/fanuc_eth_ip/cmake)
+[0.652s] -- Found fanuc_rmi: 0.0.0 (/home/rex/ros2_ws/install/fanuc_rmi/share/fanuc_rmi/cmake)
+[0.656s] -- Found pluginlib: 5.1.2 (/opt/ros/humble/share/pluginlib/cmake)
+[0.669s] -- Found hardware_interface: 2.52.2 (/opt/ros/humble/share/hardware_interface/cmake)
+[0.746s] -- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+[0.752s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.760s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")  
+[0.807s] -- Configuring done
+[0.832s] -- Generating done
+[0.839s] -- Build files have been written to: /home/rex/ros2_ws/build/fanuc_control
+[0.847s] Invoked command in '/home/rex/ros2_ws/build/fanuc_control' returned '0': AMENT_PREFIX_PATH=/home/rex/ros2_ws/install/fanuc_rmi:/home/rex/ros2_ws/install/fanuc_eth_ip:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rex/ros2_ws/install/fanuc_rmi:/home/rex/ros2_ws/install/fanuc_eth_ip:/opt/ros/humble LD_LIBRARY_PATH=/home/rex/ros2_ws/install/fanuc_rmi/lib:/home/rex/ros2_ws/install/fanuc_eth_ip/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_control -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rex/ros2_ws/install/fanuc_control
+[0.848s] Invoking command in '/home/rex/ros2_ws/build/fanuc_control': AMENT_PREFIX_PATH=/home/rex/ros2_ws/install/fanuc_rmi:/home/rex/ros2_ws/install/fanuc_eth_ip:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rex/ros2_ws/install/fanuc_rmi:/home/rex/ros2_ws/install/fanuc_eth_ip:/opt/ros/humble LD_LIBRARY_PATH=/home/rex/ros2_ws/install/fanuc_rmi/lib:/home/rex/ros2_ws/install/fanuc_eth_ip/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/rex/ros2_ws/build/fanuc_control -- -j12 -l12
+[0.883s] [ 50%] [32mBuilding CXX object CMakeFiles/fanuc.dir/src/fanuc_hw.cpp.o[0m
+[0.883s] [ 50%] [32mBuilding CXX object CMakeFiles/dpm.dir/src/dpm.cpp.o[0m
+[2.624s] [01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_control/src/dpm.cpp:[m[K In function '[01m[Kint main(int, char**)[m[K':
+[2.624s] [01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_control/src/dpm.cpp:174:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: '[01m[Kint[m[K' and '[01m[Kstd::vector<std::__cxx11::basic_string<char> >::size_type[m[K' {aka '[01m[Klong unsigned int[m[K'} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[2.624s]   174 |     for(int i=0;[01;35m[Ki<c_names.size()[m[K;i++)
+[2.624s]       |                 [01;35m[K~^~~~~~~~~~~~~~~[m[K
+[2.624s] [01m[K/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_control/src/dpm.cpp:183:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: '[01m[Kint[m[K' and '[01m[Kstd::vector<std::__cxx11::basic_string<char> >::size_type[m[K' {aka '[01m[Klong unsigned int[m[K'} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[2.624s]   183 |     for(int i=0;[01;35m[Ki<j_names.size()[m[K;i++)
+[2.624s]       |                 [01;35m[K~^~~~~~~~~~~~~~~[m[K
+[5.131s] [ 75%] [32m[1mLinking CXX shared library libfanuc.so[0m
+[5.349s] [ 75%] Built target fanuc
+[7.336s] [100%] [32m[1mLinking CXX executable dpm[0m
+[7.675s] [100%] Built target dpm
+[7.682s] Invoked command in '/home/rex/ros2_ws/build/fanuc_control' returned '0': AMENT_PREFIX_PATH=/home/rex/ros2_ws/install/fanuc_rmi:/home/rex/ros2_ws/install/fanuc_eth_ip:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rex/ros2_ws/install/fanuc_rmi:/home/rex/ros2_ws/install/fanuc_eth_ip:/opt/ros/humble LD_LIBRARY_PATH=/home/rex/ros2_ws/install/fanuc_rmi/lib:/home/rex/ros2_ws/install/fanuc_eth_ip/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/rex/ros2_ws/build/fanuc_control -- -j12 -l12
+[7.683s] Invoking command in '/home/rex/ros2_ws/build/fanuc_control': AMENT_PREFIX_PATH=/home/rex/ros2_ws/install/fanuc_rmi:/home/rex/ros2_ws/install/fanuc_eth_ip:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rex/ros2_ws/install/fanuc_rmi:/home/rex/ros2_ws/install/fanuc_eth_ip:/opt/ros/humble LD_LIBRARY_PATH=/home/rex/ros2_ws/install/fanuc_rmi/lib:/home/rex/ros2_ws/install/fanuc_eth_ip/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/rex/ros2_ws/build/fanuc_control
+[7.688s] -- Install configuration: ""
+[7.689s] -- Execute custom install script
+[7.689s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control//hw_plugin.xml
+[7.696s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/include/fanuc/fanuc_control/fanuc_hw.h
+[7.702s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/launch/dpm_example.launch.py
+[7.708s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/launch/robot_bringup.launch.py
+[7.714s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/config/controllers.yaml
+[7.720s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/config/dpm_params.yaml
+[7.726s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/config/params.yaml
+[7.732s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/config/scaled_velocity_controller.yaml
+[7.738s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/lib/fanuc_control/dpm
+[7.743s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/environment/library_path.sh
+[7.749s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/environment/library_path.dsv
+[7.755s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/ament_index/resource_index/package_run_dependencies/fanuc_control
+[7.760s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/ament_index/resource_index/parent_prefix_path/fanuc_control
+[7.766s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/environment/ament_prefix_path.sh
+[7.771s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/environment/ament_prefix_path.dsv
+[7.777s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/environment/path.sh
+[7.783s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/environment/path.dsv
+[7.788s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/local_setup.bash
+[7.793s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/local_setup.sh
+[7.800s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/local_setup.zsh
+[7.805s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/local_setup.dsv
+[7.811s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/package.dsv
+[7.816s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/ament_index/resource_index/packages/fanuc_control
+[7.822s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/fanuc_control
+[7.828s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/cmake/ament_cmake_export_targets-extras.cmake
+[7.833s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/cmake/ament_cmake_export_include_directories-extras.cmake
+[7.839s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/cmake/ament_cmake_export_dependencies-extras.cmake
+[7.845s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/cmake/fanuc_controlConfig.cmake
+[7.850s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/cmake/fanuc_controlConfig-version.cmake
+[7.855s] -- Symlinking: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/package.xml
+[7.861s] -- Installing: /home/rex/ros2_ws/install/fanuc_control/lib/libfanuc.so
+[7.863s] -- Set runtime path of "/home/rex/ros2_ws/install/fanuc_control/lib/libfanuc.so" to ""
+[7.863s] -- Installing: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/cmake/fanucExport.cmake
+[7.863s] -- Installing: /home/rex/ros2_ws/install/fanuc_control/share/fanuc_control/cmake/fanucExport-noconfig.cmake
+[7.864s] Invoked command in '/home/rex/ros2_ws/build/fanuc_control' returned '0': AMENT_PREFIX_PATH=/home/rex/ros2_ws/install/fanuc_rmi:/home/rex/ros2_ws/install/fanuc_eth_ip:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rex/ros2_ws/install/fanuc_rmi:/home/rex/ros2_ws/install/fanuc_eth_ip:/opt/ros/humble LD_LIBRARY_PATH=/home/rex/ros2_ws/install/fanuc_rmi/lib:/home/rex/ros2_ws/install/fanuc_eth_ip/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/rex/ros2_ws/build/fanuc_control

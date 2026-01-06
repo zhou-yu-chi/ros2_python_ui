@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-680c3d8ea4c86883f1a8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "fanuc_srvs_msgs__py",
+					"jsonFile" : "directory-fanuc_srvs_msgs__py-965be557331921bcf3a0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/rex/ros2_ws/build/fanuc_srvs_msgs/fanuc_srvs_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "fanuc_srvs_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_fanuc_srvs_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_fanuc_srvs_msgs_egg-a654625c3f5cb8c9b4ed.json",
+					"name" : "ament_cmake_python_build_fanuc_srvs_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_fanuc_srvs_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_fanuc_srvs_msgs-ed61a4e586bc89b3e0c6.json",
+					"name" : "ament_cmake_python_symlink_fanuc_srvs_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fanuc_srvs_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fanuc_srvs_msgs-9312cc1910adec541f8d.json",
+					"name" : "fanuc_srvs_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fanuc_srvs_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fanuc_srvs_msgs__cpp-2ca8cbbc01198aeca00d.json",
+					"name" : "fanuc_srvs_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "fanuc_srvs_msgs__py::@f21866b4a85773063647",
+					"jsonFile" : "target-fanuc_srvs_msgs__py-fbce405ce4d060f41416.json",
+					"name" : "fanuc_srvs_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fanuc_srvs_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fanuc_srvs_msgs__rosidl_generator_c-7e8cc9d8df0fdca92e89.json",
+					"name" : "fanuc_srvs_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fanuc_srvs_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fanuc_srvs_msgs__rosidl_generator_py-c0b6a9859cb6d6f248a0.json",
+					"name" : "fanuc_srvs_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fanuc_srvs_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fanuc_srvs_msgs__rosidl_typesupport_c-a5121023aa3c0c410ed1.json",
+					"name" : "fanuc_srvs_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fanuc_srvs_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fanuc_srvs_msgs__rosidl_typesupport_c__pyext-a389e3503383246f95b9.json",
+					"name" : "fanuc_srvs_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fanuc_srvs_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fanuc_srvs_msgs__rosidl_typesupport_cpp-11598ea22becffc22140.json",
+					"name" : "fanuc_srvs_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fanuc_srvs_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fanuc_srvs_msgs__rosidl_typesupport_fastrtps_c-38402421ed8b6a0fdcbe.json",
+					"name" : "fanuc_srvs_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fanuc_srvs_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fanuc_srvs_msgs__rosidl_typesupport_fastrtps_c__pyext-9e2092e7b3ebfc687b53.json",
+					"name" : "fanuc_srvs_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fanuc_srvs_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fanuc_srvs_msgs__rosidl_typesupport_fastrtps_cpp-14d0650d4b927116f4f4.json",
+					"name" : "fanuc_srvs_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fanuc_srvs_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fanuc_srvs_msgs__rosidl_typesupport_introspection_c-92fa8572cdaa931eb16e.json",
+					"name" : "fanuc_srvs_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fanuc_srvs_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fanuc_srvs_msgs__rosidl_typesupport_introspection_c__pyext-80473774d640c9ea104b.json",
+					"name" : "fanuc_srvs_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fanuc_srvs_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fanuc_srvs_msgs__rosidl_typesupport_introspection_cpp-412afd4a1798f66bdae3.json",
+					"name" : "fanuc_srvs_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fanuc_srvs_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fanuc_srvs_msgs_uninstall-7058e45b17e0a94bbe00.json",
+					"name" : "fanuc_srvs_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-2252bfee7b76aa63c927.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rex/ros2_ws/build/fanuc_srvs_msgs",
+		"source" : "/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_srvs/fanuc_srvs_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

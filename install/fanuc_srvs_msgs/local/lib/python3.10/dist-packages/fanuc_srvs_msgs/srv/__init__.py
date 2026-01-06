@@ -1,0 +1,1 @@
+/home/rex/ros2_ws/build/fanuc_srvs_msgs/rosidl_generator_py/fanuc_srvs_msgs/srv/__init__.py

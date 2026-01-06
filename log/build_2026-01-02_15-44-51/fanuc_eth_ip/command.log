@@ -1,0 +1,6 @@
+Invoking command in '/home/rex/ros2_ws/build/fanuc_eth_ip': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rex/ros2_ws/install/fanuc_eth_ip
+Invoked command in '/home/rex/ros2_ws/build/fanuc_eth_ip' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_eth_ip -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rex/ros2_ws/install/fanuc_eth_ip
+Invoking command in '/home/rex/ros2_ws/build/fanuc_eth_ip': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rex/ros2_ws/build/fanuc_eth_ip -- -j12 -l12
+Invoked command in '/home/rex/ros2_ws/build/fanuc_eth_ip' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rex/ros2_ws/build/fanuc_eth_ip -- -j12 -l12
+Invoking command in '/home/rex/ros2_ws/build/fanuc_eth_ip': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rex/ros2_ws/build/fanuc_eth_ip
+Invoked command in '/home/rex/ros2_ws/build/fanuc_eth_ip' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rex/ros2_ws/build/fanuc_eth_ip

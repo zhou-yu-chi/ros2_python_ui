@@ -1,0 +1,1 @@
+/home/rex/ros2_ws/build/crx_description/ament_cmake_environment_hooks/local_setup.sh

@@ -1,0 +1,16 @@
+/home/rex/ros2_ws/install/fanuc_srvs/lib/fanuc_srvs/fanuc_srvs
+/home/rex/ros2_ws/install/fanuc_srvs/share/ament_index/resource_index/package_run_dependencies/fanuc_srvs
+/home/rex/ros2_ws/install/fanuc_srvs/share/ament_index/resource_index/parent_prefix_path/fanuc_srvs
+/home/rex/ros2_ws/install/fanuc_srvs/share/fanuc_srvs/environment/ament_prefix_path.sh
+/home/rex/ros2_ws/install/fanuc_srvs/share/fanuc_srvs/environment/ament_prefix_path.dsv
+/home/rex/ros2_ws/install/fanuc_srvs/share/fanuc_srvs/environment/path.sh
+/home/rex/ros2_ws/install/fanuc_srvs/share/fanuc_srvs/environment/path.dsv
+/home/rex/ros2_ws/install/fanuc_srvs/share/fanuc_srvs/local_setup.bash
+/home/rex/ros2_ws/install/fanuc_srvs/share/fanuc_srvs/local_setup.sh
+/home/rex/ros2_ws/install/fanuc_srvs/share/fanuc_srvs/local_setup.zsh
+/home/rex/ros2_ws/install/fanuc_srvs/share/fanuc_srvs/local_setup.dsv
+/home/rex/ros2_ws/install/fanuc_srvs/share/fanuc_srvs/package.dsv
+/home/rex/ros2_ws/install/fanuc_srvs/share/ament_index/resource_index/packages/fanuc_srvs
+/home/rex/ros2_ws/install/fanuc_srvs/share/fanuc_srvs/cmake/fanuc_srvsConfig.cmake
+/home/rex/ros2_ws/install/fanuc_srvs/share/fanuc_srvs/cmake/fanuc_srvsConfig-version.cmake
+/home/rex/ros2_ws/install/fanuc_srvs/share/fanuc_srvs/package.xml

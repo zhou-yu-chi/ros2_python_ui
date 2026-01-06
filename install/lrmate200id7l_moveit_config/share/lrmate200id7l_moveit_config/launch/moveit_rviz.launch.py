@@ -1,0 +1,1 @@
+/home/rex/ros2_ws/src/lrmate200id7l_moveit_config/launch/moveit_rviz.launch.py

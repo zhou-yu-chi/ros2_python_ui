@@ -1,0 +1,1 @@
+/home/rex/ros2_ws/src/ros2_fanuc_interface/crx_moveit_config/crx20ia_l_moveit_config/launch/demo.launch.py

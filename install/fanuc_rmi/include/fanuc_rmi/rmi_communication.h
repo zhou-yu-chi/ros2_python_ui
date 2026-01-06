@@ -1,0 +1,1 @@
+/home/rex/ros2_ws/src/ros2_fanuc_interface/fanuc_rmi/include/fanuc_rmi/rmi_communication.h

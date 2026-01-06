@@ -1,0 +1,1 @@
+/home/rex/ros2_ws/src/ros2_fanuc_interface/crx_description/launch/view_robot.launch.py

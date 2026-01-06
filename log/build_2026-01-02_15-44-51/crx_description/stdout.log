@@ -1,0 +1,164 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/rex/ros2_ws/build/crx_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/config/config.rviz
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/launch/gazebo.launch.py
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/launch/view_robot.launch.py
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia/collision/link_1.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia/collision/link_2.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia/collision/link_3.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia/collision/link_4.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia/collision/link_5.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia/collision/link_6.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia/collision/link_base.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia/visual/link_1.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia/visual/link_2.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia/visual/link_2__.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia/visual/link_3.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia/visual/link_4.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia/visual/link_5.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia/visual/link_6.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia/visual/link_base.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia_l/collision/link_1.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia_l/collision/link_2.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia_l/collision/link_3.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia_l/collision/link_4.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia_l/collision/link_5.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia_l/collision/link_6.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia_l/collision/link_base.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia_l/visual/getinertia.py
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia_l/visual/link_1.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia_l/visual/link_2.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia_l/visual/link_3.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia_l/visual/link_4.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia_l/visual/link_5.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia_l/visual/link_6.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx10ia_l/visual/link_base.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx20ia_l/collision/link_1.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx20ia_l/collision/link_2.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx20ia_l/collision/link_3.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx20ia_l/collision/link_4.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx20ia_l/collision/link_5.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx20ia_l/collision/link_6.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx20ia_l/collision/link_base.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx20ia_l/visual/link_1.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx20ia_l/visual/link_2.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx20ia_l/visual/link_3.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx20ia_l/visual/link_4.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx20ia_l/visual/link_5.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx20ia_l/visual/link_6.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx20ia_l/visual/link_base.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/collision/link_1.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/collision/link_2.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/collision/link_3.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/collision/link_4.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/collision/link_5.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/collision/link_6.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/collision/link_base.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/visual/link_1.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/visual/link_1_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/visual/link_2.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/visual/link_2_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/visual/link_3.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/visual/link_3_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/visual/link_4.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/visual/link_4_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/visual/link_5.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/visual/link_5_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/visual/link_6.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/visual/link_6_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/visual/link_base.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx25ia/visual/link_base_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/collision/link_1.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/collision/link_2.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/collision/link_3.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/collision/link_4.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/collision/link_5.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/collision/link_6.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/collision/link_base.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/visual/link_1.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/visual/link_1_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/visual/link_2.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/visual/link_2_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/visual/link_3.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/visual/link_3_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/visual/link_4.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/visual/link_4_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/visual/link_5.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/visual/link_5_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/visual/link_6.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/visual/link_6_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/visual/link_base.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx30ia/visual/link_base_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/collision/link_1.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/collision/link_2.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/collision/link_3.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/collision/link_4.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/collision/link_5.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/collision/link_6.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/collision/link_base.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/visual/link_1.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/visual/link_1_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/visual/link_2.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/visual/link_2_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/visual/link_3.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/visual/link_3_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/visual/link_4.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/visual/link_4_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/visual/link_5.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/visual/link_5_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/visual/link_6.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/visual/link_6_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/visual/link_base.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/meshes/crx5ia/visual/link_base_merged.stl
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx.gazebo.xacro
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx.ros2_control.xacro
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx10ia/crx10ia.urdf.xacro
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx10ia/crx10ia.xacro
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx10ia_l/crx10ia_l.urdf
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx10ia_l/crx10ia_l.urdf.xacro
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx10ia_l/crx10ia_l.urdf_OLD.xacro
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx10ia_l/crx10ia_l.xacro
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx10ia_l/robot.dae
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx20ia_l/crx20ia_l.urdf.xacro
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx20ia_l/crx20ia_l.xacro
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx20ia_l/crx20ia_l_sim.xacro
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx25ia/crx25ia.urdf.xacro
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx25ia/crx25ia.xacro
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx30ia/crx30ia.urdf.xacro
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx30ia/crx30ia.xacro
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx5ia/crx5ia.urdf.xacro
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/urdf/crx5ia/crx5ia.xacro
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/ament_index/resource_index/package_run_dependencies/crx_description
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/ament_index/resource_index/parent_prefix_path/crx_description
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/environment/path.sh
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/environment/path.dsv
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/local_setup.bash
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/local_setup.sh
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/local_setup.zsh
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/local_setup.dsv
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/package.dsv
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/ament_index/resource_index/packages/crx_description
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/cmake/crx_descriptionConfig.cmake
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/cmake/crx_descriptionConfig-version.cmake
+-- Symlinking: /home/rex/ros2_ws/install/crx_description/share/crx_description/package.xml

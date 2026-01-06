@@ -1,0 +1,1 @@
+/home/rex/ros2_ws/build/fanuc_srvs_msgs/rosidl_typesupport_introspection_c/fanuc_srvs_msgs/srv/detail/screwdriver_move__rosidl_typesupport_introspection_c.h
